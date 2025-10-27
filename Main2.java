@@ -1,4 +1,10 @@
-import java.util.Scanner;
+/*
+ * @filename - Main2.java
+ * @description - Main driver program to interact with user and call MyString2 methods.
+ *              Handles input validation and menu display.
+ * @author - Ram Goyal
+*/import java.util.Scanner;
+
 
 public class Main2 {
     public static void main(String[] args) {

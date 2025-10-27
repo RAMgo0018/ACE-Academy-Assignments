@@ -148,6 +148,7 @@ public class MyString2{
 
     public String numberToWords(int num) {
         if (num == 0) return "zero";
+        if(num<0) return "minus " + helper(-num);
         return helper(num).trim();
     }
 
